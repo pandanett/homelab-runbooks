@@ -161,11 +161,3 @@ Common issues:
   - Ensure the Proxmox node has correct time (NTP enabled under **Datacenter → Cluster → Time**).
 
 ---
-
-## 8. Related Runbooks
-
-- `loopia-dns.md` – Loopia DNS and API user setup
-- `proxmox-install.md` – Install Proxmox VE
-- `proxmox-non-subscription-repo.md` – Switch to no-subscription APT repo
-- `proxmox-users-admin-2fa.md` – Users, admin account and 2FA in Proxmox
-- `traefik-https-letsencrypt.md` – Using Let’s Encrypt with Loopia DNS from Traefik (if applicable)

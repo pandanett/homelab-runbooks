@@ -221,12 +221,3 @@ Now only key-based login is allowed, and root login via SSH is disabled.
 - For heavier or more complex workloads, use a full VM (see `proxmox-create-ubuntu-vm.md`).
 
 ---
-
-## 8. Related Runbooks
-
-- `proxmox-create-ubuntu-vm.md` – Create an Ubuntu VM (full virtual machine)
-- `proxmox-install.md` – Install Proxmox VE
-- `proxmox-users-admin-2fa.md` – Users, admin account and 2FA
-- `proxmox-non-subscription-repo.md` – No-subscription APT repository
-- `proxmox-backup-jobs.md` – Backup jobs for VMs and containers
-- `proxmox-acme-loopia.md` – ACME / Let’s Encrypt certificates with Loopia DNS

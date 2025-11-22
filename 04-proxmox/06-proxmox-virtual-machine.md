@@ -257,11 +257,3 @@ For multiple similar VMs (e.g. `docker01`, `netbox01`, `dev01`):
    - Update any app-specific config
 
 ---
-
-## 8. Related Runbooks
-
-- `proxmox-install.md` – Install Proxmox VE
-- `proxmox-users-admin-2fa.md` – Users, admin account and 2FA
-- `proxmox-non-subscription-repo.md` – No-subscription APT repository
-- `proxmox-backup-jobs.md` – Backup jobs for VMs and containers
-- `proxmox-acme-loopia.md` – ACME / Let’s Encrypt certificates with Loopia DNS

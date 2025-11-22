@@ -101,9 +101,3 @@ ssh root@<PROXMOX-IP>
    ```
 
 ---
-
-## 3. Related Runbooks / Next Steps
-
-- `proxmox-install.md` – Install Proxmox VE
-- `proxmox-maintenance.md` – Regular updates and maintenance
-- `proxmox-backup-jobs.md` – Backup configuration and jobs

@@ -116,10 +116,3 @@ Next login as `admin@pve` will also require TOTP.
   - When the admin account is broken
 
 ---
-
-## 8. Related Runbooks
-
-- `proxmox-install.md` – Install Proxmox VE
-- `proxmox-non-subscription-repo.md` – Switch to no-subscription APT repo
-- `proxmox-backup-jobs.md` – Configure Proxmox backups
-- `proxmox-create-vm-and-lxc.md` – Create VMs and containers

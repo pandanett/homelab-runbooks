@@ -137,11 +137,3 @@ A backup is only useful if you can restore it. Basic verification steps:
 For advanced setups (offsite backups, Proxmox Backup Server, encryption), use separate runbooks.
 
 ---
-
-## 7. Related Runbooks / Next Steps
-
-- `proxmox-install.md` – Install Proxmox VE
-- `proxmox-users-admin-2fa.md` – Users, admin account and 2FA
-- `proxmox-non-subscription-repo.md` – Switch to no-subscription APT repo
-- `proxmox-create-vm-and-lxc.md` – Create VMs and containers
-- `proxmox-backup-offsite.md` – (optional) Offsite / NAS / PBS backup strategy

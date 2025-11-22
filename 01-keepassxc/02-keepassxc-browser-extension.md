@@ -134,9 +134,3 @@ Recommended for homelab:
    - Remove unused / stale browser connections.
 
 ---
-
-## 7. Related Runbooks
-
-- `installer-keepassxc.md` – Install KeePassXC and create the first database
-- `proxmox-users-admin-2fa.md` – Proxmox admin accounts (good candidates to store in KeePassXC)
-- `proxmox-acme-loopia.md` – ACME / Let’s Encrypt (API credentials can be stored in KeePassXC)

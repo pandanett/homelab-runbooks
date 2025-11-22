@@ -347,8 +347,3 @@ docker compose down
 Traefik stays running and is ready for real applications.
 
 ---
-
-Further extensions (separate runbooks):
-
-- Traefik with HTTPS and Let’s Encrypt (ACME)
-- Putting Grafana, NetBox, Gitea, etc. behind Traefik

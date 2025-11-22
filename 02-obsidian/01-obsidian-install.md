@@ -106,9 +106,3 @@ You can later add more notes such as:
   Use the left **File explorer** pane to create and move folders/notes.
 
 ---
-
-## 7. Related Runbooks
-
-- `installer-keepassxc.md` – KeePassXC vault for passwords
-- `proxmox-install.md` – Proxmox VE installation
-- `proxmox-users-admin-2fa.md` – Proxmox admin users and 2FA
